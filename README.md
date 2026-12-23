@@ -13,11 +13,11 @@ algorithms such as decomposition approaches and structured Interior-Point method
 
 ## Quick links
 
-- 📦 **Umbrella project (start here):** [smspp-project](https://gitlab.com/smspp/smspp-project)
-- 🧩 **Core library:** [SMSpp](https://gitlab.com/smspp/smspp)
-- 🚀 **Getting started (C++):** [tutorial](https://gitlab.com/smspp/smspp-project/-/wikis/Getting-Started-with-SMS++)
-- 🐍 **Use it from Python:** [pySMSpp & pypsa2smspp](https://gitlab.com/smspp/smspp-project/-/wikis/Using-SMS++-from-Python)
-- 🛠️ **Install, configure, troubleshoot & develop:** [Project Wiki](https://gitlab.com/smspp/smspp-project/-/wikis/home)
+- 📦 **Umbrella project (start here):** [smspp-project](https://gitlab.com/smspp/smspp-project) · [on GitHub](https://github.com/SMSpp-Project/smspp-project)
+- 🧩 **Core library:** [SMSpp](https://gitlab.com/smspp/smspp) · [on GitHub](https://github.com/SMSpp-Project/SMSpp)
+- 🚀 **Getting started (C++):** [tutorial](https://gitlab.com/smspp/smspp-project/-/wikis/Getting-Started-with-SMS++) · [on GitHub](https://github.com/SMSpp-Project/smspp-project/wiki/Getting-Started-with-SMS++)
+- 🐍 **Use it from Python:** [pySMSpp & pypsa2smspp](https://gitlab.com/smspp/smspp-project/-/wikis/Using-SMS++-from-Python) · [on GitHub](https://github.com/SMSpp-Project/smspp-project/wiki/Using-SMS++-from-Python)
+- 🛠️ **Install, configure, troubleshoot & develop:** [Project Wiki](https://gitlab.com/smspp/smspp-project/-/wikis/home) · [on GitHub](https://github.com/SMSpp-Project/smspp-project/wiki)
 - 📖 **API reference:** <https://smspp.gitlab.io/smspp-project>
 - 📘 **User manual:** [web](https://smspp.gitlab.io/smspp-project/manual/) · [PDF](https://gitlab.com/smspp/smspp-project/-/raw/develop/manual/SMS++-manual.pdf)
-- 🐞 **Issues & contributions:** [issues](https://gitlab.com/smspp/smspp-project/-/issues)
+- 🐞 **Issues & contributions:** [on GitLab](https://gitlab.com/smspp/smspp-project/-/issues)
